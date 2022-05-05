@@ -14,6 +14,7 @@ Before creating a new release, we must perform following sanity checks:
 # Release process
 Assume we are going to release version **X.Y.Z** (X, Y and Z follows [semantic versioning](https://semver.org/)). After ensuring pre-release checks are okay, we go ahead and perform following actions
 
+- [ ] Update CHANGELOG file
 - [ ] Create release brach from main branch with name **release-X.Y.Z**
 - [ ] Locally check out release branch
 - [ ] Create an annotated tag for new release using `git tag -a vX.Y.Z -m vX.Y.Z`
