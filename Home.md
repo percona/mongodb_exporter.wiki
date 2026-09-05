@@ -46,6 +46,4 @@ Point the process to any mongo port and it will detect if it is a mongos, replic
 
 ### Contact
 
-- David Murphy - [Twitter](https://twitter.com/dmurphy_data) / [Github](https://github.com/dbmurphy) / [Email](mailto:david.murphy@percona.com)
-- Tim Vaillancourt - [Github](https://github.com/timvaillancourt) / [Email](mailto:tim.vaillancourt@percona.com)
-- Percona - [Twitter](https://twitter.com/Percona) / [Contact Page](https://www.percona.com/about-percona/contact)
+- Percona - [X](https://x.com/Percona) / [Contact Page](https://www.percona.com/contact-us)
