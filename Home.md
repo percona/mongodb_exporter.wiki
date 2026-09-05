@@ -2,10 +2,6 @@
 
 Based on MongoDB exporter for prometheus.io, written in go (https://github.com/dcu/mongodb_exporter), but forked for full sharded support and structure changes.
 
-### Experimental
-
-The exporter is in beta/experimental state and field names are **very likely to change** and features may change or get removed!
-
 ### Features
 
 - MongoDB Server Status metrics (*cursors, operations, indexes, storage, etc*)
@@ -40,7 +36,6 @@ Point the process to any mongo port and it will detect if it is a mongos, replic
 
 - Document more configurations options here
 - Stabilize WiredTiger support (*currently beta/experimental*)
-- Add support for PerconaFT and RocksDB storage engines
 - Write more go tests
 - Version scheme
 
